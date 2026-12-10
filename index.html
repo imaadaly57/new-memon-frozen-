@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rindaan Cafe & Cuisine – Fast food in Lyari, Karachi</title>
+<meta name="claude:search" content="Website for Rindaan Cafe & Cuisine, a fast food restaurant in Kumhar Wara, Lyari, Karachi. Full menu with prices for rice, salan and fast food, phone number, address and directions. Balochi embroidery inspired look in deep maroon, black and gold with diamond and mirror-work borders.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Hind:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#F6EBDD; --surface:#FFF8EE; --text:#2A1216; --muted:#6B4A4A;
+  --maroon:#7A1426; --gold:#B7791F; --ivory:#FFF3DC; --green:#1F5E4B; --line:#D9BFA0; --on-maroon:#FFF3DC;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#170A0D; --surface:#241014; --text:#F4E6CF; --muted:#BFA68F;
+    --maroon:#8E1A2F; --gold:#E0A83E; --ivory:#FFF3DC; --green:#4FA98B; --line:#4A2A2E; --on-maroon:#FFF3DC; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#170A0D; --surface:#241014; --text:#F4E6CF; --muted:#BFA68F;
+  --maroon:#8E1A2F; --gold:#E0A83E; --ivory:#FFF3DC; --green:#4FA98B; --line:#4A2A2E; --on-maroon:#FFF3DC; color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family:"Hind",system-ui,sans-serif;font-size:18px;line-height:1.55}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* Balochi embroidery band: diamonds with mirror dots */
+.band{height:28px;background:
+  radial-gradient(circle at 14px 14px,var(--ivory) 0 2.5px,transparent 3px) 0 0/28px 28px,
+  linear-gradient(45deg,var(--gold) 25%,transparent 25% 75%,var(--gold) 75%) 0 0/28px 28px,
+  linear-gradient(45deg,var(--gold) 25%,transparent 25% 75%,var(--gold) 75%) 14px 14px/28px 28px,
+  var(--maroon)}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+
+.hero{background:var(--maroon);color:var(--on-maroon);padding:54px 0 48px;text-align:center}
+.hero h1{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:clamp(3.4rem,14vw,8rem);line-height:1;margin:0;color:var(--ivory)}
+.hero .sub{font-family:"Rozha One",Georgia,serif;font-size:clamp(1.1rem,3.6vw,1.8rem);color:var(--gold);margin:.3rem 0 0}
+.hero .lede{max-width:32em;margin:18px auto 26px;opacity:.92;font-size:1.12rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btns{justify-content:center}
+.btn{display:inline-block;padding:14px 24px;border-radius:6px;font:inherit;font-weight:700;text-decoration:none;border:2px solid var(--gold);cursor:pointer;text-align:center}
+.btn.primary{background:var(--gold);color:#2A1216}
+.btn.ghost{background:transparent;color:inherit}
+.btn:hover{filter:brightness(1.1)}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:36px}
+.fact{background:var(--surface);border:2px solid var(--maroon);padding:18px 20px;text-align:center;border-radius:4px;position:relative}
+.fact b{display:block;font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:1.7rem;color:var(--maroon);line-height:1.2}
+.fact span{color:var(--muted);font-size:.97rem}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fact b{color:var(--gold)}}
+
+section{padding:58px 0 0}
+h2{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:clamp(2rem,6vw,3rem);margin:0 0 6px;text-align:center}
+.rule{height:14px;width:min(260px,70%);margin:0 auto 30px;background:
+  radial-gradient(circle at 50% 50%,var(--gold) 0 4px,transparent 5px) center/14px 14px repeat-x}
+.note{max-width:34em;margin:0 auto 30px;text-align:center;color:var(--muted)}
+
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px;align-items:start}
+.card{background:var(--surface);border:2px solid var(--maroon);padding:0 0 12px;border-radius:4px;overflow:hidden}
+.card h3{margin:0;background:var(--maroon);color:var(--on-maroon);font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:1.6rem;padding:10px 20px;border-bottom:6px double var(--gold)}
+.card ul{list-style:none;margin:0;padding:8px 20px 0}
+.card li{display:flex;align-items:baseline;gap:8px;padding:9px 0}
+.card li .n{flex:0 1 auto}
+.card li .d{flex:1 1 20px;border-bottom:2px dotted var(--line);transform:translateY(-4px);min-width:12px}
+.card li .p{flex:none;font-weight:700;color:var(--maroon)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .card li .p{color:var(--gold)}}
+.card small{display:block;color:var(--muted);font-size:.85rem;line-height:1.3}
+
+.deal{margin-top:26px;border:2px solid var(--gold);background:var(--surface);padding:20px 24px;text-align:center;border-radius:4px}
+.deal b{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:1.5rem;color:var(--maroon);display:block}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .deal b{color:var(--gold)}}
+
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.way{background:var(--surface);border-left:10px solid var(--gold);padding:20px 22px;border-radius:2px 14px 14px 2px}
+.way:nth-child(2){border-left-color:var(--green)}
+.way h3{margin:0 0 6px;font-size:1.3rem}
+.way p{margin:0;color:var(--muted)}
+
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px;align-items:start}
+address{font-style:normal;background:var(--surface);padding:22px;border:2px dashed var(--gold);border-radius:4px}
+address p{margin:0 0 12px}
+.code{display:inline-block;background:var(--gold);color:#2A1216;padding:2px 12px;border-radius:4px;font-weight:700;letter-spacing:.04em}
+.phone{font-family:"Rozha One",Georgia,serif;font-size:1.8rem;text-decoration:none;color:var(--maroon)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .phone{color:var(--gold)}}
+#copied{min-height:1.5em;color:var(--green);font-weight:700;margin:10px 0 0}
+
+footer{margin-top:64px;text-align:center}
+footer .wrap{padding:22px;color:var(--muted);font-size:.95rem}
+
+.card li{flex-wrap:wrap}
+.step{display:flex;align-items:center;gap:6px;margin-left:auto}
+.step button{width:34px;height:34px;border-radius:50%;border:2px solid var(--maroon);background:transparent;color:var(--maroon);font:inherit;font-size:1.2rem;font-weight:700;line-height:1;cursor:pointer;padding:0}
+.step button:hover{background:var(--maroon);color:var(--on-maroon)}
+.step .q{min-width:1.6em;text-align:center;font-weight:700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .step button{border-color:var(--gold);color:var(--gold)}:root:not([data-theme="light"]) .step button:hover{background:var(--gold);color:#2A1216}}
+.order{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px;align-items:start}
+.panel{background:var(--surface);border:2px solid var(--maroon);border-radius:4px;padding:20px 22px}
+.panel h3{margin:0 0 12px;font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:1.5rem}
+.cart{list-style:none;margin:0;padding:0}
+.cart li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dotted var(--line)}
+.muted{color:var(--muted)}.small{font-size:.9rem;margin:12px 0 0}
+.total{display:flex;justify-content:space-between;font-size:1.2rem;margin:14px 0 0}
+.total b{color:var(--maroon)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .total b{color:var(--gold)}}
+.f{display:block;margin:0 0 14px;font-weight:700;font-size:.95rem}
+.f input,.f textarea{display:block;width:100%;margin-top:4px;padding:11px 12px;font:inherit;font-weight:400;color:var(--text);background:var(--bg);border:2px solid var(--line);border-radius:4px}
+.f input:focus,.f textarea:focus{border-color:var(--gold)}
+.f[hidden]{display:none}
+.mode{border:0;margin:0 0 14px;padding:0;display:flex;gap:22px}
+.mode label{display:flex;align-items:center;gap:8px;font-weight:700;cursor:pointer}
+.mode input{accent-color:var(--maroon);width:20px;height:20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.btn.wide{display:block;width:100%}
+.err{color:#C8102E;font-weight:700;min-height:1.4em;margin:10px 0 0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .err{color:#FF8A94}}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;justify-content:space-between;gap:12px;padding:14px 22px calc(14px + env(safe-area-inset-bottom,0px));background:var(--gold);color:#2A1216;font-weight:700;text-decoration:none;border-top:3px double var(--maroon)}
+.bar[hidden]{display:none}
+</style>
+</head>
+<body>
+<div class="band" aria-hidden="true"></div>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Rindaan</h1>
+    <p class="sub">Cafe &amp; Cuisine</p>
+    <p class="lede">Biryani, karahi, nihari and fast food in the heart of Lyari, Karachi. Dine in or take it home.</p>
+    <div class="btns">
+      <a class="btn primary" href="tel:+923325172782">Call 0332-5172782</a>
+      <a class="btn ghost" href="#menu">See menu</a>
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=V292%2BVCG%20Karachi" target="_blank" rel="noopener">Get directions</a>
+    </div>
+  </div>
+</header>
+<div class="band" aria-hidden="true"></div>
+
+<main class="wrap">
+  <div class="facts">
+    <div class="fact"><b>3.5 / 5</b><span>from 24 Google reviews</span></div>
+    <div class="fact"><b>Rs 1–5,000</b><span>typical spend per person</span></div>
+    <div class="fact"><b>Dine-in &amp; Takeout</b><span>eat here or take it away</span></div>
+  </div>
+
+  <section id="menu">
+    <h2>Our menu</h2>
+    <div class="rule" aria-hidden="true"></div>
+    <div class="menu" id="menuGrid"></div>
+    <div class="deal"><b>Lunch or dinner service</b>Rs 1,500 per person, Monday to Friday.</div>
+  </section>
+
+  <section id="order">
+    <h2>Order online</h2>
+    <div class="rule" aria-hidden="true"></div>
+    <p class="note">Pick your items with the + buttons above, fill in your details and send the order to us on WhatsApp. We confirm it with you right away.</p>
+    <div class="order">
+      <div class="panel">
+        <h3>Your order</h3>
+        <ul id="cartList" class="cart"></ul>
+        <p id="empty" class="muted">Nothing added yet. Use the + buttons in the menu.</p>
+        <p class="total">Total <b id="total">Rs 0</b></p>
+      </div>
+      <div class="panel">
+        <h3>Your details</h3>
+        <fieldset class="mode">
+          <legend class="sr">How do you want your order?</legend>
+          <label><input type="radio" name="mode" value="Takeout" checked> Takeout</label>
+          <label><input type="radio" name="mode" value="Delivery"> Delivery</label>
+        </fieldset>
+        <label class="f">Your name<input id="fname" type="text" autocomplete="name"></label>
+        <label class="f">Phone number<input id="fphone" type="tel" autocomplete="tel" inputmode="tel"></label>
+        <label class="f" id="addrWrap" hidden>Delivery address<textarea id="faddr" rows="2" autocomplete="street-address"></textarea></label>
+        <label class="f">Note (optional)<textarea id="fnote" rows="2" placeholder="For example: chicken or beef, less spicy"></textarea></label>
+        <a class="btn primary wide" id="send" href="#" target="_blank" rel="noopener">Send order on WhatsApp</a>
+        <p id="err" class="err" role="alert"></p>
+        <p class="muted small">Delivery availability and charges are confirmed on WhatsApp. Or call <a href="tel:+923325172782">0332-5172782</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ways">
+    <h2>Eat your way</h2>
+    <div class="rule" aria-hidden="true"></div>
+    <div class="ways">
+      <div class="way"><h3>Dine-in</h3><p>Take a seat at the cafe and eat fresh with family or friends.</p></div>
+      <div class="way"><h3>Takeout</h3><p>In a hurry? Call ahead or order at the counter and take it with you.</p></div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <h2>Visit Rindaan</h2>
+    <div class="rule" aria-hidden="true"></div>
+    <div class="visit">
+      <address>
+        <p><strong>Rindaan Cafe &amp; Cuisine</strong></p>
+        <p id="addr">Ghareeb Shah Shoes Market New Road, near The Ayub Store, Kumhar Wara, Lyari, Karachi, Pakistan</p>
+        <p>Plus code: <span class="code">V292+VCG</span></p>
+        <div class="btns">
+          <a class="btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=V292%2BVCG%20Karachi" target="_blank" rel="noopener">Open in Google Maps</a>
+          <button class="btn ghost" type="button" id="copy">Copy address</button>
+        </div>
+        <p id="copied" role="status" aria-live="polite"></p>
+      </address>
+      <div>
+        <h3 style="margin:0 0 8px;font-size:1.3rem">Call to order</h3>
+        <p style="margin:0 0 12px"><a class="phone" href="tel:+923325172782">0332-5172782</a></p>
+        <p style="margin:0;color:var(--muted)">Look for the Ghareeb Shah shoes market on New Road in Kumhar Wara. We are next to The Ayub Store.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<a class="bar" id="bar" href="#order" hidden><span id="barCount">0 items</span><span id="barTotal">Rs 0</span><span>View order</span></a>
+
+<footer>
+  <div class="wrap">© 2026 Rindaan Cafe &amp; Cuisine, Lyari, Karachi.</div>
+  <div class="band" aria-hidden="true"></div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('copy'),msg=document.getElementById('copied');
+  btn.addEventListener('click',function(){
+    var text=document.getElementById('addr').textContent+' (V292+VCG)';
+    function done(ok){msg.textContent=ok?'Address copied.':'Could not copy. Select the address and copy it manually.'}
+    try{
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done(true)},function(){done(false)})}
+      else{done(false)}
+    }catch(e){done(false)}
+  });
+})();
+</script>
+<script>
+(function(){
+  var WA='923325172782'; /* WhatsApp number for orders */
+  var MENU=[
+   {t:'Rice',i:[['Chicken Biryani',300,''],['Chinese Rice with Manchurian',400,''],['Daal Chawal',250,'with achar and salad'],['Chana Chawal',300,'with salad'],['Kabuli Pulao',350,'']]},
+   {t:'Salan',i:[['Chicken Korma',300,''],['Chicken / Beef Kofta',300,''],['Chicken / Beef Nihari',300,''],['Chicken Makhni',350,''],['Chicken Karahi',350,''],['Haleem',250,'']]},
+   {t:'Fast food',i:[['Chicken Chowmein',300,''],['Chicken Macaroni',300,''],['Nuggets',250,'6 pieces'],['Club Sandwich',250,''],['Chicken Burger',250,''],['Shami Burger',150,''],['Cheesy Pasta',550,'']]}
+  ];
+  var qty={},price={},qEls={};
+  var grid=document.getElementById('menuGrid');
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+  function money(n){return 'Rs '+n.toLocaleString('en-US')}
+  MENU.forEach(function(sec){
+    var card=el('div','card');card.appendChild(el('h3','',sec.t));
+    var ul=el('ul');
+    sec.i.forEach(function(it){
+      var name=it[0];price[name]=it[1];qty[name]=0;
+      var li=el('li'),n=el('span','n',name);
+      if(it[2]){n.appendChild(el('small','',it[2]))}
+      li.appendChild(n);li.appendChild(el('span','d'));li.appendChild(el('span','p',money(it[1])));
+      var st=el('span','step'),m=el('button','','−'),p=el('button','','+'),q=el('span','q','0');
+      m.type='button';p.type='button';m.setAttribute('aria-label','Remove one '+name);p.setAttribute('aria-label','Add one '+name);
+      m.addEventListener('click',function(){change(name,-1)});p.addEventListener('click',function(){change(name,1)});
+      st.appendChild(m);st.appendChild(q);st.appendChild(p);li.appendChild(st);ul.appendChild(li);qEls[name]=q;
+    });
+    card.appendChild(ul);grid.appendChild(card);
+  });
+  var list=document.getElementById('cartList'),empty=document.getElementById('empty'),totalEl=document.getElementById('total'),
+      bar=document.getElementById('bar'),barCount=document.getElementById('barCount'),barTotal=document.getElementById('barTotal'),err=document.getElementById('err');
+  function change(name,d){qty[name]=Math.max(0,Math.min(20,qty[name]+d));qEls[name].textContent=qty[name];render()}
+  function lines(){return Object.keys(qty).filter(function(k){return qty[k]>0})}
+  function total(){return lines().reduce(function(a,k){return a+qty[k]*price[k]},0)}
+  function render(){
+    var ls=lines(),count=0;list.textContent='';
+    ls.forEach(function(k){count+=qty[k];var li=el('li');li.appendChild(el('span','',qty[k]+' × '+k));li.appendChild(el('span','',money(qty[k]*price[k])));list.appendChild(li)});
+    empty.hidden=ls.length>0;totalEl.textContent=money(total());
+    bar.hidden=ls.length===0;barCount.textContent=count+(count===1?' item':' items');barTotal.textContent=money(total());
+  }
+  var addrWrap=document.getElementById('addrWrap');
+  function mode(){return document.querySelector('input[name="mode"]:checked').value}
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="mode"]'),function(r){r.addEventListener('change',function(){addrWrap.hidden=mode()!=='Delivery'})});
+  var send=document.getElementById('send');
+  send.addEventListener('click',function(e){
+    var name=document.getElementById('fname').value.trim(),phone=document.getElementById('fphone').value.trim(),
+        addr=document.getElementById('faddr').value.trim(),note=document.getElementById('fnote').value.trim(),md=mode(),msg='';
+    if(!lines().length)msg='Add at least one item from the menu.';
+    else if(!name)msg='Enter your name.';
+    else if(phone.replace(/\D/g,'').length<10)msg='Enter a valid phone number.';
+    else if(md==='Delivery'&&!addr)msg='Enter your delivery address.';
+    err.textContent=msg;
+    if(msg){e.preventDefault();return}
+    var t='New order for Rindaan Cafe & Cuisine\n\n'+lines().map(function(k){return qty[k]+' x '+k+' - '+money(qty[k]*price[k])}).join('\n')+
+      '\n\nTotal: '+money(total())+'\nOrder type: '+md+'\nName: '+name+'\nPhone: '+phone+(md==='Delivery'?'\nAddress: '+addr:'')+(note?'\nNote: '+note:'');
+    send.href='https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
